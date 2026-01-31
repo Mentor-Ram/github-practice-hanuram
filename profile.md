@@ -16,3 +16,6 @@ Hanuram
 
 ## Fun Fact
 I am learning GitHub for the first time and enjoying it 😄
+
+## Future Goals
+Become confident with GitHub and backend deployment
